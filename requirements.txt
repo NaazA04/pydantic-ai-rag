@@ -1,0 +1,6 @@
+pydantic-ai-slim[groq]
+chromadb
+sentence-transformers
+streamlit
+pypdf
+python-dotenv
